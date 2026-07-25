@@ -1,0 +1,7 @@
+C:\Users\Dhruv\OneDrive\Documents\A Sem - 5\.net\practicals\practical_1\practical_1\practical_1\bin\Debug\practical_1.exe.config
+C:\Users\Dhruv\OneDrive\Documents\A Sem - 5\.net\practicals\practical_1\practical_1\practical_1\bin\Debug\practical_1.exe
+C:\Users\Dhruv\OneDrive\Documents\A Sem - 5\.net\practicals\practical_1\practical_1\practical_1\bin\Debug\practical_1.pdb
+C:\Users\Dhruv\OneDrive\Documents\A Sem - 5\.net\practicals\practical_1\practical_1\practical_1\obj\Debug\practical_1.csproj.AssemblyReference.cache
+C:\Users\Dhruv\OneDrive\Documents\A Sem - 5\.net\practicals\practical_1\practical_1\practical_1\obj\Debug\practical_1.csproj.CoreCompileInputs.cache
+C:\Users\Dhruv\OneDrive\Documents\A Sem - 5\.net\practicals\practical_1\practical_1\practical_1\obj\Debug\practical_1.exe
+C:\Users\Dhruv\OneDrive\Documents\A Sem - 5\.net\practicals\practical_1\practical_1\practical_1\obj\Debug\practical_1.pdb
